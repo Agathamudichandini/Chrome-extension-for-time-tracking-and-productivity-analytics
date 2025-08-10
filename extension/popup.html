@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Productivity Tracker</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 300px; padding: 10px; }
+    .domain-entry { margin-bottom: 10px; }
+    .productive { color: green; }
+    .unproductive { color: red; }
+    .neutral { color: gray; }
+  </style>
+  <!-- Use relative paths inside extension -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <img src="logo.png" alt="Logo" style="width:60px; height:60px; display:block; margin:auto;">
+  
+  <h2>Time Tracking Summary</h2>
+  <div id="summary"></div>
+  <button id="exportBtn">Export Weekly Report</button>
+
+  <script src="js/script.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
